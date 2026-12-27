@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HistoryLab | Ôn tập Lịch sử</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="ambient a1"></div><div class="ambient a2"></div>
+<header class="topbar"><a class="brand" href="#"><span class="brand-icon">H</span><span>HISTORY<span class="brand-light">LAB</span><small>KHÔNG GIAN ÔN TẬP LỊCH SỬ</small></span></a><div class="top-right"><span class="live-dot"></span><span>Chế độ luyện tập</span></div></header>
+<main class="container">
+<section id="home" class="hero">
+ <div class="hero-copy"><div class="eyebrow"><span>✦</span> HỌC THÔNG MINH · NHỚ LÂU HƠN</div><h1>Chinh phục<br><em>Lịch sử</em> của bạn.</h1><p>Ôn tập bằng câu hỏi ngẫu nhiên, kiểm tra kiến thức và xem lại từng đáp án sau mỗi lượt làm bài.</p><div class="hero-stats"><div><b>69</b><span>câu trắc nghiệm</span></div><i></i><div><b>6</b><span>bộ đúng / sai</span></div><i></i><div><b>24</b><span>nhận định</span></div></div></div>
+ <div class="hero-art"><div class="orbit orbit1"></div><div class="orbit orbit2"></div><div class="history-card"><div class="card-top"><span>HỒ SƠ ÔN TẬP</span><span>✦ 2026</span></div><div class="big-number">11</div><div class="card-title">LỊCH SỬ THẾ GIỚI<br>HIỆN ĐẠI</div><div class="timeline"><span></span><span></span><span></span><span></span></div><div class="card-foot">LEARN · PRACTICE · MASTER</div></div><div class="floating-note">✧ Mỗi lượt là một đề mới</div></div>
+</section>
+<section class="setup panel">
+ <div class="section-heading"><div><span class="step">01 / BẮT ĐẦU</span><h2>Sẵn sàng ôn tập?</h2></div><span class="pill">ĐỀ NGẪU NHIÊN</span></div>
+ <p class="setup-description">Toàn bộ câu hỏi trắc nghiệm và nhận định đúng / sai từ hai tài liệu được gộp chung. Hệ thống tự động xáo trộn câu hỏi, đáp án và thứ tự nhận định mỗi lượt.</p>
+ <div class="setup-bottom"><div class="random-hint"><span>⤨</span><div><b>Không cần chọn chế độ</b><small>Nhấn nút bên cạnh để bắt đầu làm đề ngẫu nhiên.</small></div></div><button id="startBtn" class="primary-btn">Vào làm bài <span>→</span></button></div>
+</section>
+<section class="info-grid"><article class="info-card"><div class="info-icon purple">▦</div><div><b>Ngân hàng câu hỏi</b><p>69 câu trắc nghiệm và 24 nhận định đúng/sai từ tài liệu ôn tập.</p></div></article><article class="info-card"><div class="info-icon orange">✓</div><div><b>Chấm điểm tức thì</b><p>Biết kết quả, xem đáp án và rà soát các câu chưa chính xác.</p></div></article><article class="info-card"><div class="info-icon green">↻</div><div><b>Luyện tập không giới hạn</b><p>Mỗi lượt làm bài đều được xáo trộn để tăng khả năng ghi nhớ.</p></div></article></section>
+<section id="quiz" class="panel quiz-panel hidden">
+ <div class="quiz-head"><div><span class="step">02 / ĐANG LUYỆN TẬP</span><h2 id="quizTitle">Bài ôn tập</h2><span id="quizSub" class="muted"></span></div><div class="quiz-tools"><span id="counter" class="counter">01 / 10</span><button id="quitBtn" class="ghost-btn">Thoát</button></div></div>
+ <div class="progress-track"><div id="progress" class="progress-fill"></div></div>
+ <div id="questionArea"></div>
+ <div class="quiz-nav"><button id="prevBtn" class="ghost-btn">← Câu trước</button><div id="answeredCount" class="muted">Đã trả lời 0 câu</div><button id="nextBtn" class="primary-btn">Câu tiếp theo →</button><button id="submitBtn" class="submit-btn hidden">Nộp bài & xem kết quả</button></div>
+</section>
+<section id="result" class="panel result-panel hidden">
+ <div class="result-top"><div><span class="step">03 / KẾT QUẢ</span><h2>Hoàn thành bài ôn tập!</h2><p class="muted">Cùng xem lại kết quả và củng cố kiến thức nhé.</p></div><div id="scoreRing" class="score-ring"><div><b id="score">0%</b><small>ĐIỂM SỐ</small></div></div></div>
+ <div class="result-stats"><div><b id="correctNum">0</b><span>Chính xác</span></div><div><b id="wrongNum">0</b><span>Chưa đúng</span></div><div><b id="totalNum">0</b><span>Tổng câu</span></div></div>
+ <div class="result-actions"><button id="retryBtn" class="primary-btn">Làm đề ngẫu nhiên mới ↻</button><button id="reviewBtn" class="ghost-btn">Xem lại đáp án</button><button id="homeBtn" class="ghost-btn">Về trang chủ</button></div>
+ <div id="reviewList" class="review-list hidden"></div>
+</section>
+<footer><span>HISTORYLAB</span><span>Học từ quá khứ · Hiểu hiện tại · Kiến tạo tương lai</span></footer>
+</main>
+<script src="data.js"></script><script src="app.js"></script>
+</body></html>
